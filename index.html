@@ -6,17 +6,17 @@
     <title>Somaia Islam Zaara 🧪 Portfolio</title>
     <!-- External CSS -->
     <link rel="stylesheet" href="style.css">
-    <!-- Google Fonts for Apothecary Editorial Look -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <h2 class="logo">Zaara<span>.🌿</span></h2>
+    <header class="header">
+        <h2 class="logo">Zaara<span>.🌿</span></h2>
+        <button class="menu-icon" id="menu-icon" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+        <nav class="navbar">
             <ul>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -28,16 +28,23 @@
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
+        <a href="#contact" class="gradient-btn">Contact Me</a>
     </header>
 
     <!-- Hero Section -->
     <section id="about" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span>Somaia Islam Zaara</span> 🌿</h1>
+            <p class="tagline">Software Engineering with AI 🤖 | Cybersecurity 🐍 | Programming Languages 🧪</p>
+            <p class="quote">"Unlearning the noise, decoding the logic." 🍃</p>
+            <div class="btn-group">
+                <a href="#academics" class="btn">Academics</a>
+                <a href="#contact" class="btn outline">Contact</a>
+            </div>
+        </div>
         <div class="profile-container">
             <img src="https://media.tenor.com/JFwo067mLKIAAAAM/maomao-apothecary-diaries.gif" alt="Maomao / Zaara" class="profile-pic">
         </div>
-        <h1>Hi, I'm <span>Somaia Islam Zaara</span> 🌿</h1>
-        <p class="tagline">Software Engineering with AI 🤖 | Cybersecurity 🐍 | Programming Languages 🧪</p>
-        <p class="quote">"Unlearning the noise, decoding the logic." 🍃</p>
     </section>
 
     <!-- Core Focus & Skills -->
