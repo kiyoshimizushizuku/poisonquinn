@@ -48,3 +48,21 @@ function sendToSMS() {
     var url = "sms:" + phone + "?body=" + encodeURIComponent(body);
     window.location.href = url;
 }
+
+// Mobile menu
+var menuIcon = document.getElementById("menu-icon");
+var navbar = document.querySelector(".navbar");
+if (menuIcon && navbar) {
+    menuIcon.addEventListener("click", function () {
+        navbar.classList.toggle("active");
+        menuIcon.firstElementChild.classList.toggle("fa-bars");
+        menuIcon.firstElementChild.classList.toggle("fa-xmark");
+    });
+    navbar.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+            navbar.classList.remove("active");
+            menuIcon.firstElementChild.classList.add("fa-bars");
+            menuIcon.firstElementChild.classList.remove("fa-xmark");
+        });
+    });
+}
